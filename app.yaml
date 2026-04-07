@@ -1,0 +1,6 @@
+runtime: python310  # or python39
+entrypoint: streamlit run your_app.py --server.port $PORT --server.enableCORS false
+
+handlers:
+  - url: /.*
+    script: auto
